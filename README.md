@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Viktoriia Mykhalova
 
-<!--
-**ViktoriiaMykhalova/ViktoriiaMykhalova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Frontend Developer (Trainee/Junior)**  
+💻 Passionate about web UI, interactive design & modern tech.  
+📍 Based in Gdańsk, Poland  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Projects
+- [🎨 Resume Website](https://github.com/ViktoriiaMykhalova/victory) — personal online CV with light/dark theme  
+- [🤖 AI Avatar Demo](#) — video-based learning assistant  
+- [🗣️ LinguaLand+](#) — gamified language learning prototype  
+
+---
+
+### 🧠 Skills
+- **Core:** JavaScript (ES6), Git, GitHub, Figma  
+- **Other:** Python, SQL, C++  
+- **Tools:** VS Code, Chrome DevTools  
+- **Learning:** React, Web Animations, AI integrations  
+
+---
+
+### 💬 Soft Skills
+Teamwork, communication, analytical thinking, adaptability, presentation & problem-solving.
+
+---
+
+### 📫 Contact me
+📧 [vika.mikhalyova.180304@gmail.com](mailto:vika.mikhalyova.180304@gmail.com)  
+💼 [LinkedIn](https://www.linkedin.com/in/viktoriia-mykhalova-3501b0233)  
+🌍 [Portfolio Website](#)
+
+---
+
+⭐ *"Learning by doing — one project at a time."*
